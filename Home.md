@@ -9,4 +9,4 @@
 Secciones
 
 * Procesos
-* Planificación
+* [Planificacion](https://github.com/joaquinipar/teoria_sistemas_operativos/wiki/Material-Planificaci%C3%B3n)
