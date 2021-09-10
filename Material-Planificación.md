@@ -107,9 +107,9 @@ La respuesta correcta es: Generalmente solo se pueden implementar con un estimad
 
 Starvation (inanición) es una problemática que:
 Seleccione una:
-a. Podría nunca ocurrir, independientemente del algoritmo utilizado.
-b. Ocurrirá siempre que se utilizen algoritmos como SJF.
-c. Ninguna de las anteriores.
+1. Podría nunca ocurrir, independientemente del algoritmo utilizado.
+2. Ocurrirá siempre que se utilizen algoritmos como SJF.
+3. Ninguna de las anteriores.
 
 
 <details> 
@@ -124,9 +124,9 @@ La respuesta correcta es: Podría nunca ocurrir, independientemente del algoritm
 
 En un algoritmo multinivel realimentado (Feedback Multinivel):
 Seleccione una:
-a. La prioridad de los procesos es dinámica.
-b. Ninguna de las anteriores.
-c. La prioridad de los procesos es estática.
+1. La prioridad de los procesos es dinámica.
+2. Ninguna de las anteriores.
+3. La prioridad de los procesos es estática.
 
 
 <details> 
