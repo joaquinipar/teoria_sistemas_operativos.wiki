@@ -76,7 +76,7 @@ La respuesta correcta es: Ninguna de las anteriores.<br />
 
 La interrupción de Clock permite:
 Seleccione una:
-1. Ninguna de las anteriores. 
+1. Ninguna de las anteriores. 
 2. Que el procesador realice un cambio de proceso.
 3. Que un proceso pueda realizar una llamada al sistema.
 <details> 
