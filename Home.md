@@ -9,4 +9,5 @@
 Secciones
 
 * Procesos
-* [Planificacion](https://github.com/joaquinipar/teoria_sistemas_operativos/wiki/Material-Planificaci%C3%B3n)
+* Planificacion
+  * [Cuestionario Planificacion](https://github.com/joaquinipar/teoria_sistemas_operativos/wiki/Material-Planificaci%C3%B3n) 
